@@ -1,0 +1,1156 @@
+{
+  "version": 1,
+  "projectName": "Demo \u2014 Studio + Server Room",
+  "racks": [
+    {
+      "id": "rack_ri4sknf",
+      "name": "Studio Rack",
+      "totalU": 24
+    },
+    {
+      "id": "rack_3dgsy4p",
+      "name": "Server Rack",
+      "totalU": 24
+    }
+  ],
+  "items": [
+    {
+      "id": "item_2moc597",
+      "name": "Patch Bay \u2014 1/4\" TRS (24pt)",
+      "category": "Patching",
+      "u": 1,
+      "width": "full",
+      "color": "#8e8e93",
+      "watts": null,
+      "rackId": "rack_ri4sknf",
+      "startU": 1,
+      "half": null,
+      "shelved": false,
+      "ports": {
+        "front": [
+          {
+            "id": "port_y0iuwui",
+            "name": "IN 1",
+            "type": "trs"
+          },
+          {
+            "id": "port_cx8zm2g",
+            "name": "IN 2",
+            "type": "trs"
+          },
+          {
+            "id": "port_6frcobz",
+            "name": "IN 3",
+            "type": "trs"
+          },
+          {
+            "id": "port_u9vltxt",
+            "name": "IN 4",
+            "type": "trs"
+          },
+          {
+            "id": "port_mlcokjg",
+            "name": "IN 5",
+            "type": "trs"
+          },
+          {
+            "id": "port_8psxcq0",
+            "name": "IN 6",
+            "type": "trs"
+          },
+          {
+            "id": "port_u2bxj4l",
+            "name": "IN 7",
+            "type": "trs"
+          },
+          {
+            "id": "port_hyuf8ar",
+            "name": "IN 8",
+            "type": "trs"
+          },
+          {
+            "id": "port_5w3b4gh",
+            "name": "IN 9",
+            "type": "trs"
+          },
+          {
+            "id": "port_fofvwkg",
+            "name": "IN 10",
+            "type": "trs"
+          },
+          {
+            "id": "port_jvew3l6",
+            "name": "IN 11",
+            "type": "trs"
+          },
+          {
+            "id": "port_nl04v7z",
+            "name": "IN 12",
+            "type": "trs"
+          },
+          {
+            "id": "port_gc17maw",
+            "name": "IN 13",
+            "type": "trs"
+          },
+          {
+            "id": "port_7t98ar3",
+            "name": "IN 14",
+            "type": "trs"
+          },
+          {
+            "id": "port_cpzpha0",
+            "name": "IN 15",
+            "type": "trs"
+          },
+          {
+            "id": "port_k4k1okn",
+            "name": "IN 16",
+            "type": "trs"
+          },
+          {
+            "id": "port_dsti5pd",
+            "name": "IN 17",
+            "type": "trs"
+          },
+          {
+            "id": "port_ujuewye",
+            "name": "IN 18",
+            "type": "trs"
+          },
+          {
+            "id": "port_edxsux2",
+            "name": "IN 19",
+            "type": "trs"
+          },
+          {
+            "id": "port_vwixpfg",
+            "name": "IN 20",
+            "type": "trs"
+          },
+          {
+            "id": "port_5akqhv7",
+            "name": "IN 21",
+            "type": "trs"
+          },
+          {
+            "id": "port_d4r35m8",
+            "name": "IN 22",
+            "type": "trs"
+          },
+          {
+            "id": "port_4793yx0",
+            "name": "IN 23",
+            "type": "trs"
+          },
+          {
+            "id": "port_ifrt7hk",
+            "name": "IN 24",
+            "type": "trs"
+          }
+        ],
+        "rear": [
+          {
+            "id": "port_uansi9n",
+            "name": "OUT 1",
+            "type": "trs"
+          },
+          {
+            "id": "port_jlyzb9v",
+            "name": "OUT 2",
+            "type": "trs"
+          },
+          {
+            "id": "port_39cklah",
+            "name": "OUT 3",
+            "type": "trs"
+          },
+          {
+            "id": "port_9ozri3s",
+            "name": "OUT 4",
+            "type": "trs"
+          },
+          {
+            "id": "port_nrf8e4r",
+            "name": "OUT 5",
+            "type": "trs"
+          },
+          {
+            "id": "port_z54wpaw",
+            "name": "OUT 6",
+            "type": "trs"
+          },
+          {
+            "id": "port_grcfygn",
+            "name": "OUT 7",
+            "type": "trs"
+          },
+          {
+            "id": "port_kxtybgb",
+            "name": "OUT 8",
+            "type": "trs"
+          },
+          {
+            "id": "port_hd4dvld",
+            "name": "OUT 9",
+            "type": "trs"
+          },
+          {
+            "id": "port_gm7c4qi",
+            "name": "OUT 10",
+            "type": "trs"
+          },
+          {
+            "id": "port_ogn26ky",
+            "name": "OUT 11",
+            "type": "trs"
+          },
+          {
+            "id": "port_ogc7pj8",
+            "name": "OUT 12",
+            "type": "trs"
+          },
+          {
+            "id": "port_uxlryjs",
+            "name": "OUT 13",
+            "type": "trs"
+          },
+          {
+            "id": "port_0a2smh9",
+            "name": "OUT 14",
+            "type": "trs"
+          },
+          {
+            "id": "port_cugti39",
+            "name": "OUT 15",
+            "type": "trs"
+          },
+          {
+            "id": "port_58bgkin",
+            "name": "OUT 16",
+            "type": "trs"
+          },
+          {
+            "id": "port_hihs7oc",
+            "name": "OUT 17",
+            "type": "trs"
+          },
+          {
+            "id": "port_36w67dt",
+            "name": "OUT 18",
+            "type": "trs"
+          },
+          {
+            "id": "port_1wwi752",
+            "name": "OUT 19",
+            "type": "trs"
+          },
+          {
+            "id": "port_zl4ju6w",
+            "name": "OUT 20",
+            "type": "trs"
+          },
+          {
+            "id": "port_n0epkn4",
+            "name": "OUT 21",
+            "type": "trs"
+          },
+          {
+            "id": "port_3we0ny1",
+            "name": "OUT 22",
+            "type": "trs"
+          },
+          {
+            "id": "port_wu5ig7w",
+            "name": "OUT 23",
+            "type": "trs"
+          },
+          {
+            "id": "port_lm919x4",
+            "name": "OUT 24",
+            "type": "trs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "item_e51daht",
+      "name": "UA Apollo x8 (Gen 2)",
+      "category": "Audio Interfaces",
+      "u": 1,
+      "width": "full",
+      "color": "#ff9f0a",
+      "watts": 35,
+      "rackId": "rack_ri4sknf",
+      "startU": 2,
+      "half": null,
+      "shelved": false,
+      "ports": {
+        "front": [
+          {
+            "id": "port_cc6i7df",
+            "name": "MIC 1",
+            "type": "xlr-f"
+          },
+          {
+            "id": "port_bfa0949",
+            "name": "MIC 2",
+            "type": "xlr-f"
+          },
+          {
+            "id": "port_6f9momh",
+            "name": "MIC 3",
+            "type": "xlr-f"
+          },
+          {
+            "id": "port_7z8riwn",
+            "name": "MIC 4",
+            "type": "xlr-f"
+          },
+          {
+            "id": "port_oiom6ul",
+            "name": "PHONES",
+            "type": "stereo-mini"
+          }
+        ],
+        "rear": [
+          {
+            "id": "port_rpg8o1y",
+            "name": "LINE IN 1",
+            "type": "trs"
+          },
+          {
+            "id": "port_7qo4t92",
+            "name": "LINE IN 2",
+            "type": "trs"
+          },
+          {
+            "id": "port_yn076q4",
+            "name": "LINE IN 3",
+            "type": "trs"
+          },
+          {
+            "id": "port_aeanfbo",
+            "name": "LINE IN 4",
+            "type": "trs"
+          },
+          {
+            "id": "port_tay951d",
+            "name": "LINE OUT 1",
+            "type": "trs"
+          },
+          {
+            "id": "port_yl8nvzb",
+            "name": "LINE OUT 2",
+            "type": "trs"
+          },
+          {
+            "id": "port_3kbfm2d",
+            "name": "LINE OUT 3",
+            "type": "trs"
+          },
+          {
+            "id": "port_y2wvnqw",
+            "name": "LINE OUT 4",
+            "type": "trs"
+          },
+          {
+            "id": "port_7sty822",
+            "name": "LINE OUT 5",
+            "type": "trs"
+          },
+          {
+            "id": "port_2e42u8m",
+            "name": "LINE OUT 6",
+            "type": "trs"
+          },
+          {
+            "id": "port_q9dr7ps",
+            "name": "LINE OUT 7",
+            "type": "trs"
+          },
+          {
+            "id": "port_n043omj",
+            "name": "LINE OUT 8",
+            "type": "trs"
+          },
+          {
+            "id": "port_5lb33ua",
+            "name": "ADAT IN",
+            "type": "adat"
+          },
+          {
+            "id": "port_wdf3sxp",
+            "name": "ADAT OUT",
+            "type": "adat"
+          },
+          {
+            "id": "port_0e1evgs",
+            "name": "S/PDIF IN",
+            "type": "spdif-coax"
+          },
+          {
+            "id": "port_f956elw",
+            "name": "S/PDIF OUT",
+            "type": "spdif-coax"
+          },
+          {
+            "id": "port_zps1rwc",
+            "name": "THUNDERBOLT",
+            "type": "thunderbolt"
+          },
+          {
+            "id": "port_tlu80q9",
+            "name": "AC IN",
+            "type": "iec-in"
+          }
+        ]
+      }
+    },
+    {
+      "id": "item_joyb0vk",
+      "name": "Universal Audio 1176LN Limiting Amplifier",
+      "category": "Outboard Gear",
+      "u": 1,
+      "width": "full",
+      "color": "#ff453a",
+      "watts": 18,
+      "rackId": "rack_ri4sknf",
+      "startU": 4,
+      "half": null,
+      "shelved": false,
+      "ports": {
+        "front": [],
+        "rear": [
+          {
+            "id": "port_wlme27h",
+            "name": "IN",
+            "type": "xlr-f"
+          },
+          {
+            "id": "port_hdeqe30",
+            "name": "OUT",
+            "type": "xlr-m"
+          },
+          {
+            "id": "port_8kzxspp",
+            "name": "AC IN",
+            "type": "iec-in"
+          }
+        ]
+      }
+    },
+    {
+      "id": "item_brji4ax",
+      "name": "Power Amplifier 2ch",
+      "category": "Amplifiers",
+      "u": 2,
+      "width": "full",
+      "color": "#e0662e",
+      "watts": 400,
+      "rackId": "rack_ri4sknf",
+      "startU": 5,
+      "half": null,
+      "shelved": false,
+      "ports": {
+        "front": [],
+        "rear": [
+          {
+            "id": "port_102z0wv",
+            "name": "OUT 1",
+            "type": "speakon"
+          },
+          {
+            "id": "port_3pbjjg1",
+            "name": "OUT 2",
+            "type": "speakon"
+          },
+          {
+            "id": "port_pkvst9o",
+            "name": "IN 1",
+            "type": "xlr-f"
+          },
+          {
+            "id": "port_ccegzlx",
+            "name": "IN 2",
+            "type": "xlr-f"
+          },
+          {
+            "id": "port_xq872y9",
+            "name": "AC IN",
+            "type": "iec-in"
+          }
+        ]
+      }
+    },
+    {
+      "id": "item_d3d2dt2",
+      "name": "Power Distribution Unit",
+      "category": "Power",
+      "u": 1,
+      "width": "full",
+      "color": "#bf5af2",
+      "watts": null,
+      "rackId": "rack_ri4sknf",
+      "startU": 7,
+      "half": null,
+      "shelved": false,
+      "ports": {
+        "front": [
+          {
+            "id": "port_j744gtm",
+            "name": "AC IN",
+            "type": "iec-in"
+          },
+          {
+            "id": "port_2uim04g",
+            "name": "OUT 1",
+            "type": "iec-out"
+          },
+          {
+            "id": "port_b8z74ro",
+            "name": "OUT 2",
+            "type": "iec-out"
+          },
+          {
+            "id": "port_22845wf",
+            "name": "OUT 3",
+            "type": "iec-out"
+          },
+          {
+            "id": "port_e3we8nt",
+            "name": "OUT 4",
+            "type": "iec-out"
+          },
+          {
+            "id": "port_mhakrbz",
+            "name": "OUT 5",
+            "type": "iec-out"
+          },
+          {
+            "id": "port_iyyo05m",
+            "name": "OUT 6",
+            "type": "iec-out"
+          },
+          {
+            "id": "port_sf6grx9",
+            "name": "OUT 7",
+            "type": "iec-out"
+          },
+          {
+            "id": "port_nfu98y9",
+            "name": "OUT 8",
+            "type": "iec-out"
+          }
+        ],
+        "rear": []
+      }
+    },
+    {
+      "id": "item_k7x6lnp",
+      "name": "Network Switch 24p (Gigabit)",
+      "category": "Network / IT",
+      "u": 1,
+      "width": "full",
+      "color": "#40c8e0",
+      "watts": 45,
+      "rackId": "rack_3dgsy4p",
+      "startU": 1,
+      "half": null,
+      "shelved": false,
+      "ports": {
+        "front": [
+          {
+            "id": "port_57vv8vz",
+            "name": "P 1",
+            "type": "rj45"
+          },
+          {
+            "id": "port_k8ch2nj",
+            "name": "P 2",
+            "type": "rj45"
+          },
+          {
+            "id": "port_cani1b5",
+            "name": "P 3",
+            "type": "rj45"
+          },
+          {
+            "id": "port_1rtyo5z",
+            "name": "P 4",
+            "type": "rj45"
+          },
+          {
+            "id": "port_ozhds6b",
+            "name": "P 5",
+            "type": "rj45"
+          },
+          {
+            "id": "port_ylsvole",
+            "name": "P 6",
+            "type": "rj45"
+          },
+          {
+            "id": "port_ttxdaz1",
+            "name": "P 7",
+            "type": "rj45"
+          },
+          {
+            "id": "port_s0mobl5",
+            "name": "P 8",
+            "type": "rj45"
+          },
+          {
+            "id": "port_2wve3m2",
+            "name": "P 9",
+            "type": "rj45"
+          },
+          {
+            "id": "port_wpot3vs",
+            "name": "P 10",
+            "type": "rj45"
+          },
+          {
+            "id": "port_1p63stw",
+            "name": "P 11",
+            "type": "rj45"
+          },
+          {
+            "id": "port_h6tkh0h",
+            "name": "P 12",
+            "type": "rj45"
+          },
+          {
+            "id": "port_5j32gzz",
+            "name": "P 13",
+            "type": "rj45"
+          },
+          {
+            "id": "port_2lazg58",
+            "name": "P 14",
+            "type": "rj45"
+          },
+          {
+            "id": "port_6srjs8s",
+            "name": "P 15",
+            "type": "rj45"
+          },
+          {
+            "id": "port_a3efo8h",
+            "name": "P 16",
+            "type": "rj45"
+          },
+          {
+            "id": "port_stk4diy",
+            "name": "P 17",
+            "type": "rj45"
+          },
+          {
+            "id": "port_plm4ebp",
+            "name": "P 18",
+            "type": "rj45"
+          },
+          {
+            "id": "port_9lwfv1r",
+            "name": "P 19",
+            "type": "rj45"
+          },
+          {
+            "id": "port_llqwxug",
+            "name": "P 20",
+            "type": "rj45"
+          },
+          {
+            "id": "port_ph3qu79",
+            "name": "P 21",
+            "type": "rj45"
+          },
+          {
+            "id": "port_4x94ib4",
+            "name": "P 22",
+            "type": "rj45"
+          },
+          {
+            "id": "port_1e5h17d",
+            "name": "P 23",
+            "type": "rj45"
+          },
+          {
+            "id": "port_yf1eifq",
+            "name": "P 24",
+            "type": "rj45"
+          },
+          {
+            "id": "port_bbs7sz9",
+            "name": "SFP 1",
+            "type": "sfp"
+          },
+          {
+            "id": "port_i7b3wua",
+            "name": "SFP 2",
+            "type": "sfp"
+          },
+          {
+            "id": "port_hff4un0",
+            "name": "SFP 3",
+            "type": "sfp"
+          },
+          {
+            "id": "port_gh544hu",
+            "name": "SFP 4",
+            "type": "sfp"
+          }
+        ],
+        "rear": [
+          {
+            "id": "port_wy9jrxx",
+            "name": "AC IN",
+            "type": "iec-in"
+          }
+        ]
+      }
+    },
+    {
+      "id": "item_tsm3xhu",
+      "name": "1U Server",
+      "category": "Computers",
+      "u": 1,
+      "width": "full",
+      "color": "#0a84ff",
+      "watts": 350,
+      "rackId": "rack_3dgsy4p",
+      "startU": 2,
+      "half": null,
+      "shelved": false,
+      "ports": {
+        "front": [
+          {
+            "id": "port_q8yqdu3",
+            "name": "USB",
+            "type": "usb-a"
+          }
+        ],
+        "rear": [
+          {
+            "id": "port_6qc0vqp",
+            "name": "NIC 1",
+            "type": "rj45"
+          },
+          {
+            "id": "port_debk6nx",
+            "name": "NIC 2",
+            "type": "rj45"
+          },
+          {
+            "id": "port_ywmy8ly",
+            "name": "iDRAC/iLO",
+            "type": "rj45"
+          },
+          {
+            "id": "port_2veup8h",
+            "name": "AC IN",
+            "type": "iec-in"
+          },
+          {
+            "id": "port_gfxbycm",
+            "name": "AC IN2",
+            "type": "iec-in"
+          }
+        ]
+      }
+    },
+    {
+      "id": "item_kzyhli6",
+      "name": "2U NAS \u2014 12 Bay",
+      "category": "Computers",
+      "u": 2,
+      "width": "full",
+      "color": "#0a84ff",
+      "watts": 250,
+      "rackId": "rack_3dgsy4p",
+      "startU": 5,
+      "half": null,
+      "shelved": false,
+      "ports": {
+        "front": [
+          {
+            "id": "port_i5xpcoz",
+            "name": "USB",
+            "type": "usb-a"
+          }
+        ],
+        "rear": [
+          {
+            "id": "port_aiodzwv",
+            "name": "LAN 1",
+            "type": "rj45"
+          },
+          {
+            "id": "port_opzhsnm",
+            "name": "LAN 2",
+            "type": "rj45"
+          },
+          {
+            "id": "port_p3g2ntl",
+            "name": "LAN 3",
+            "type": "rj45"
+          },
+          {
+            "id": "port_cb3vk76",
+            "name": "LAN 4",
+            "type": "rj45"
+          },
+          {
+            "id": "port_2en4n0a",
+            "name": "USB-C 1",
+            "type": "usb-c"
+          },
+          {
+            "id": "port_ehmj3nl",
+            "name": "USB-C 2",
+            "type": "usb-c"
+          },
+          {
+            "id": "port_rfyvom4",
+            "name": "AC IN",
+            "type": "iec-in"
+          },
+          {
+            "id": "port_2sithay",
+            "name": "AC IN2",
+            "type": "iec-in"
+          }
+        ]
+      }
+    },
+    {
+      "id": "item_9e0oltm",
+      "name": "UPS Battery Backup 2U",
+      "category": "Power",
+      "u": 2,
+      "width": "full",
+      "color": "#bf5af2",
+      "watts": 20,
+      "rackId": "rack_3dgsy4p",
+      "startU": 7,
+      "half": null,
+      "shelved": false,
+      "ports": {
+        "front": [],
+        "rear": [
+          {
+            "id": "port_ol66hak",
+            "name": "AC IN",
+            "type": "iec-in"
+          },
+          {
+            "id": "port_4k6vk8v",
+            "name": "OUT 1",
+            "type": "iec-out"
+          },
+          {
+            "id": "port_3ksnkzy",
+            "name": "OUT 2",
+            "type": "iec-out"
+          },
+          {
+            "id": "port_b2hbyqt",
+            "name": "OUT 3",
+            "type": "iec-out"
+          },
+          {
+            "id": "port_rbb81v9",
+            "name": "OUT 4",
+            "type": "iec-out"
+          },
+          {
+            "id": "port_nhzj1c4",
+            "name": "OUT 5",
+            "type": "iec-out"
+          },
+          {
+            "id": "port_mjoft3k",
+            "name": "OUT 6",
+            "type": "iec-out"
+          }
+        ]
+      }
+    },
+    {
+      "id": "item_x2q2ask",
+      "name": "UA Volt 2 (Desktop)",
+      "category": "Desktop / USB",
+      "u": 1,
+      "width": "half",
+      "color": "#63d9c4",
+      "watts": null,
+      "rackId": null,
+      "startU": null,
+      "half": null,
+      "shelved": true,
+      "ports": {
+        "front": [
+          {
+            "id": "port_s8wfc2x",
+            "name": "MIC 1",
+            "type": "xlr-f"
+          },
+          {
+            "id": "port_jy9yv0r",
+            "name": "MIC 2",
+            "type": "xlr-f"
+          },
+          {
+            "id": "port_lpf3eaw",
+            "name": "PHONES",
+            "type": "stereo-mini"
+          }
+        ],
+        "rear": [
+          {
+            "id": "port_k99m3gw",
+            "name": "LINE OUT 1",
+            "type": "trs"
+          },
+          {
+            "id": "port_n7txw93",
+            "name": "LINE OUT 2",
+            "type": "trs"
+          },
+          {
+            "id": "port_adphk1y",
+            "name": "MIDI IN",
+            "type": "midi"
+          },
+          {
+            "id": "port_f1z4izg",
+            "name": "MIDI OUT",
+            "type": "midi"
+          },
+          {
+            "id": "port_bt2wfv8",
+            "name": "USB-C",
+            "type": "usb-c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "item_y0acj6m",
+      "name": "House Talkback Panel",
+      "category": "Mixers & Preamps",
+      "u": 1,
+      "width": "half",
+      "color": "#a2845e",
+      "watts": 5,
+      "rackId": null,
+      "startU": null,
+      "half": null,
+      "shelved": true,
+      "ports": {
+        "front": [
+          {
+            "id": "port_a8m7suz",
+            "name": "MIC",
+            "type": "xlr-f"
+          }
+        ],
+        "rear": [
+          {
+            "id": "port_xgpbtd8",
+            "name": "OUT",
+            "type": "xlr-m"
+          },
+          {
+            "id": "port_dt1owij",
+            "name": "AC IN",
+            "type": "iec-in"
+          }
+        ]
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "cbl_he5lnrw",
+      "a": {
+        "itemId": "item_2moc597",
+        "side": "rear",
+        "portId": "port_uansi9n"
+      },
+      "b": {
+        "itemId": "item_e51daht",
+        "side": "front",
+        "portId": "port_cc6i7df"
+      },
+      "cableType": "trs",
+      "color": "#4a90d9",
+      "label": "Vocal Mic Line 1",
+      "lengthFt": 8
+    },
+    {
+      "id": "cbl_32a4lzs",
+      "a": {
+        "itemId": "item_e51daht",
+        "side": "rear",
+        "portId": "port_tay951d"
+      },
+      "b": {
+        "itemId": "item_joyb0vk",
+        "side": "rear",
+        "portId": "port_wlme27h"
+      },
+      "cableType": "trs",
+      "color": "#4a90d9",
+      "label": "Insert to 1176",
+      "lengthFt": 2
+    },
+    {
+      "id": "cbl_8kymvtf",
+      "a": {
+        "itemId": "item_joyb0vk",
+        "side": "rear",
+        "portId": "port_hdeqe30"
+      },
+      "b": {
+        "itemId": "item_2moc597",
+        "side": "front",
+        "portId": "port_cx8zm2g"
+      },
+      "cableType": "xlr",
+      "color": "#e2564f",
+      "label": "1176 Return",
+      "lengthFt": 2
+    },
+    {
+      "id": "cbl_yztxakl",
+      "a": {
+        "itemId": "item_brji4ax",
+        "side": "rear",
+        "portId": "port_pkvst9o"
+      },
+      "b": {
+        "itemId": "item_e51daht",
+        "side": "rear",
+        "portId": "port_yl8nvzb"
+      },
+      "cableType": "xlr",
+      "color": "#e2564f",
+      "label": "Monitor Feed L",
+      "lengthFt": 3
+    },
+    {
+      "id": "cbl_641wfza",
+      "a": {
+        "itemId": "item_d3d2dt2",
+        "side": "front",
+        "portId": "port_2uim04g"
+      },
+      "b": {
+        "itemId": "item_e51daht",
+        "side": "rear",
+        "portId": "port_tlu80q9"
+      },
+      "cableType": "power",
+      "color": "#a366d9",
+      "label": "",
+      "lengthFt": 3
+    },
+    {
+      "id": "cbl_8bkxhkt",
+      "a": {
+        "itemId": "item_k7x6lnp",
+        "side": "front",
+        "portId": "port_57vv8vz"
+      },
+      "b": {
+        "itemId": "item_tsm3xhu",
+        "side": "rear",
+        "portId": "port_6qc0vqp"
+      },
+      "cableType": "cat6",
+      "color": "#3ddbd9",
+      "label": "Server Uplink",
+      "lengthFt": 1
+    },
+    {
+      "id": "cbl_zusozbj",
+      "a": {
+        "itemId": "item_k7x6lnp",
+        "side": "front",
+        "portId": "port_k8ch2nj"
+      },
+      "b": {
+        "itemId": "item_kzyhli6",
+        "side": "rear",
+        "portId": "port_aiodzwv"
+      },
+      "cableType": "cat6",
+      "color": "#3ddbd9",
+      "label": "NAS Storage Net",
+      "lengthFt": 1.5
+    },
+    {
+      "id": "cbl_2i80na7",
+      "a": {
+        "itemId": "item_9e0oltm",
+        "side": "rear",
+        "portId": "port_4k6vk8v"
+      },
+      "b": {
+        "itemId": "item_tsm3xhu",
+        "side": "rear",
+        "portId": "port_2veup8h"
+      },
+      "cableType": "power",
+      "color": "#a366d9",
+      "label": "Server Power",
+      "lengthFt": 2
+    },
+    {
+      "id": "cbl_6e2t9hl",
+      "a": {
+        "itemId": "item_9e0oltm",
+        "side": "rear",
+        "portId": "port_3ksnkzy"
+      },
+      "b": {
+        "itemId": "item_kzyhli6",
+        "side": "rear",
+        "portId": "port_rfyvom4"
+      },
+      "cableType": "power",
+      "color": "#a366d9",
+      "label": "NAS Power",
+      "lengthFt": 2
+    }
+  ],
+  "customLibrary": [
+    {
+      "name": "House Talkback Panel",
+      "category": "Mixers & Preamps",
+      "u": 1,
+      "width": "half",
+      "color": "#a2845e",
+      "watts": 5,
+      "ports": {
+        "front": [
+          {
+            "name": "MIC",
+            "type": "xlr-f"
+          }
+        ],
+        "rear": [
+          {
+            "name": "OUT",
+            "type": "xlr-m"
+          },
+          {
+            "name": "AC IN",
+            "type": "iec-in"
+          }
+        ]
+      }
+    }
+  ]
+}
